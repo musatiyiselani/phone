@@ -3,7 +3,8 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background-color: #f0f9ee;
+    background-color: #f0f9ee; /**/
+    /*background-color: black;/**/
 }
 
 
@@ -24,8 +25,9 @@ h5 {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    color: rgb(30, 42, 212);
-    background-color: rgb(240, 250, 240);
+    color: rgb(255, 0, 0);
+    background-color: rgb(240, 250, 240); /**/
+    /*background-color: black;/**/
     width: min(425px, 100vw);
 }
 
@@ -90,7 +92,8 @@ h5 {
     justify-content: center;
     align-items: center;
     color: rgb(30, 42, 212);
-    background-color: rgb(240, 250, 240);
+    background-color: rgb(240, 250, 240); /**/
+    /*background-color: black; /**/
 }
 
 
