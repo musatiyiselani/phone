@@ -124,24 +124,24 @@ let change = 0;
 function changColor() {
     if(change === 0){
         msg.style.color = "blue";
-        text.style.color = "blue";
-        date.style.color = "blue";
+        text.style.color = "brown";
+        date.style.color = "magenta";
     } else if (change === 1) {
         msg.style.color = "brown";
-        text.style.color = "brown";
+        text.style.color = "blue";
         date.style.color = "brown";
     } else if (change === 2) {
         msg.style.color = "magenta";
         text.style.color = "magenta";
-        date.style.color = "magenta";
+        date.style.color = "blue";
     } else if (change === 3) {
         msg.style.color = "yellowgreen";
         text.style.color = "yellowgreen";
-        date.style.color = "yellowgreen";
+        date.style.color = "red";
     } else if (change === 4) {
         msg.style.color = "red";
         text.style.color = "red";
-        date.style.color = "red";
+        date.style.color = "yellowgreen";
         change = -1;
     }
     change ++;
